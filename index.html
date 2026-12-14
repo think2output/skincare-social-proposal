@@ -37,11 +37,6 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
 .reel .cap{position:absolute;inset:auto 0 0 0;padding:44px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.72));font-size:13px;color:rgba(255,255,255,.78)}
 .reel .cap b{display:block;color:#fff;font-size:17px;font-weight:600;margin-bottom:2px}
 .reel .tag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:500;padding:6px 11px;border-radius:99px;background:rgba(18,14,12,.55);backdrop-filter:blur(8px);color:#fff}
-.reel.soon{background:#211a17;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
-.reel.soon em{font-size:clamp(30px,3.4vw,44px);line-height:1;display:block}
-.reel.soon em{color:var(--glow)}
-.reel.soon span{display:inline-block;margin-top:14px;font-size:13px;font-weight:500;color:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:6px 12px}
-.reel.soon .cap{background:none}
 .stats{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.12)}
 .stats div{padding:28px 24px 34px;border-left:1px solid rgba(255,255,255,.12)}
 .stats div:first-child{border-left:0;padding-left:0}
@@ -74,15 +69,16 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
         <figcaption class="cap"><b>DandRX</b>Created for a client proposal</figcaption>
       </figure>
       <figure class="reel">
+        <video src="assets/melune-motion.mp4" poster="assets/melune-poster.jpg" autoplay muted loop playsinline aria-label="melune peach milk serum jar with a milk splash and falling peaches"></video>
+        <span class="tag">Skincare</span>
+        <figcaption class="cap"><b>melune</b>Peach Milk Glazing Serum</figcaption>
+      </figure>
+      <figure class="reel">
         <video src="assets/fitboy-motion.mp4" poster="assets/fitboy-poster.webp" autoplay muted loop playsinline aria-label="Moving portrait of the model created for FITBOY"></video>
         <span class="tag">Men's skincare</span>
         <figcaption class="cap"><b>FITBOY®</b>Created for a client proposal</figcaption>
       </figure>
-      <!-- MELUNE SLOT: swap for a <video> card once assets/melune-motion.mp4 is ready -->
-      <figure class="reel soon">
-        <div><em>melune</em><span>New serum reel · coming soon</span></div>
-        <figcaption class="cap"><b>melune</b>Peach Milk Glazing Serum</figcaption>
-      </figure>
+
     </div>
 
     <div class="stats">
