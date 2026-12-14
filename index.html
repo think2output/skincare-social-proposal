@@ -98,11 +98,12 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
 .grid figure{position:relative;border-radius:16px;overflow:hidden;background:#eee6df}
 .grid figure:first-child{grid-row:span 2}
 .grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.grid figure:first-child img{aspect-ratio:3/4;height:auto}
+.grid figure:first-child img{aspect-ratio:1197/1600;height:auto}
+.grid figure:not(:first-child) img{position:absolute;inset:0}
 .grid figure:hover img{transform:scale(1.03)}
 .grid figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;font-weight:500;padding:5px 10px;border-radius:99px;background:rgba(251,248,245,.9)}
 .fine{margin-top:22px;font-size:14px;color:var(--muted)}
-@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}.grid figure:first-child{grid-column:span 2;grid-row:auto}.grid figure:not(:first-child) img{aspect-ratio:4/5}.head{flex-direction:column;align-items:start}}
+@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}.grid figure:first-child{grid-column:span 2;grid-row:auto}.grid figure:not(:first-child){aspect-ratio:4/5}.head{flex-direction:column;align-items:start}}
 </style>
 <section class="sec">
   <div class="wrap">
