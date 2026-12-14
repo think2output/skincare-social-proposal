@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Skincare Content for Meta &amp; TikTok — Jenny, ADDBLANK</title>
+<meta name="description" content="Proposal: realistic AI-generated Reels and static posts for skincare brands, built from your product images.">
+<style>
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Inter";src:url(fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-latin-400-normal.woff2) format("woff2");font-display:swap}
+
+:root{
+  --bg:#f7f2ec; --paper:#fffdfa; --ink:#1d1a17; --muted:#7a7068; --line:#e4dbd1;
+  --peach:#f3c9b0; --peach-deep:#c9785a;
+  --serif:"Instrument Serif",Georgia,serif; --sans:"Inter",system-ui,sans-serif; --mono:"Geist Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+em{font-family:var(--serif);font-style:italic;font-weight:400}
+
+/* top bar */
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.top b{font-weight:600;letter-spacing:.14em;font-size:13px}
+
+/* hero */
+.hero{padding:72px 0 40px;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(40px,6.2vw,76px);line-height:1.02;font-weight:500;letter-spacing:-.025em}
+.hero h1 em{font-size:1.08em;color:var(--peach-deep)}
+.hero p.lede{margin-top:24px;font-size:18px;max-width:34ch;color:#3d3732}
+.stat{border-top:1px solid var(--ink);padding-top:18px}
+.stat .num{font-size:clamp(56px,8vw,96px);line-height:1;font-weight:500;letter-spacing:-.04em}
+.stat .num sup{font-size:.32em;vertical-align:top;margin-left:4px;color:var(--peach-deep)}
+.stat p{margin-top:10px;color:#3d3732;max-width:30ch}
+
+/* sections */
+section{padding:72px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;margin-bottom:32px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.sec-head h2{font-size:clamp(28px,3.6vw,40px);font-weight:500;letter-spacing:-.02em}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.reel{position:relative}
+.reel .frame{aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#e9e1d8;position:relative}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel .badge{position:absolute;top:14px;left:14px;background:rgba(255,253,250,.88);backdrop-filter:blur(6px);border-radius:99px;padding:6px 11px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.reel figcaption{margin-top:14px}
+.reel figcaption b{display:block;font-weight:600;font-size:15px}
+.reel figcaption span{font-size:14px;color:var(--muted)}
+.reel.soon .frame{background:repeating-linear-gradient(135deg,#f1e6dc 0 14px,#f6ede5 14px 28px);border:1.5px dashed #d8c3b2;display:flex;align-items:center;justify-content:center;text-align:center}
+.reel.soon .frame em{font-size:34px;color:var(--peach-deep);line-height:1.1}
+
+/* stills */
+.stills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stills figure .ph{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#e9e1d8}
+.stills img{width:100%;height:100%;object-fit:cover}
+.stills figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
+.note{margin-top:28px;font-size:14px;color:var(--muted);max-width:70ch}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card .mono{display:block;margin-bottom:18px}
+.card h3{font-size:20px;font-weight:500;letter-spacing:-.01em;margin-bottom:10px}
+.card p{font-size:15px;color:#4a433d}
+
+.terms{margin-top:20px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.terms div{padding:20px 22px;border-left:1px solid var(--line)}
+.terms div:first-child{border-left:0}
+.terms b{display:block;font-weight:500;font-size:15px;margin-top:6px}
+
+/* footer */
+footer{padding:64px 0 80px;border-top:1px solid var(--line)}
+footer .sign{font-size:clamp(28px,4vw,44px);letter-spacing:-.02em;font-weight:500}
+footer .sign em{color:var(--peach-deep)}
+footer p{margin-top:12px;color:var(--muted)}
+footer a{color:var(--ink);text-underline-offset:3px}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:48px}
+  .reels{grid-template-columns:1fr 1fr}
+  .reels .reel:last-child{grid-column:span 2;max-width:calc(50% - 10px)}
+  .stills{grid-template-columns:1fr 1fr}
+  .how{grid-template-columns:1fr}
+  .terms{grid-template-columns:1fr 1fr}
+  .terms div:nth-child(3){border-left:0}
+  .terms div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:520px){
+  .wrap{padding:0 18px}
+  .reels{grid-template-columns:1fr}
+  .reels .reel:last-child{grid-column:auto;max-width:none}
+  .sec-head{flex-direction:column;gap:6px}
+  .top .mono{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <b>ADDBLANK</b>
+    <span class="mono">Proposal · Skincare social content</span>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="mono">For Meta &amp; TikTok · Reels + Static</span>
+      <h1 style="margin-top:18px">Your product images, turned into <em>scroll-stopping</em> skincare content.</h1>
+      <p class="lede">Realistic AI-generated Reels and static posts, built around your real packaging so the product always looks right.</p>
+    </div>
+    <div class="stat">
+      <div class="num">10,185<sup>+</sup></div>
+      <p>AI images generated on Higgsfield alone in the last 12 months. Tens of thousands more across other tools, including ComfyUI.</p>
+    </div>
+  </div>
+</div>
+
+<section id="reels">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Reels <em>in motion</em></h2>
+      <span class="mono">9:16 · Created for client proposals</span>
+    </div>
+
+    <div class="reels">
+      <figure class="reel">
+        <div class="frame">
+          <video src="assets/dandrx-motion.mp4" poster="assets/dandrx-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Moving scene of a man resting on a bathtub edge beside the DandRX shampoo bottle"></video>
+          <span class="badge">Haircare</span>
+        </div>
+        <figcaption><b>DandRX</b><span>Created for a client proposal · US scalp-care brand</span></figcaption>
+      </figure>
+
+      <figure class="reel">
+        <div class="frame">
+          <video src="assets/fitboy-motion.mp4" poster="assets/fitboy-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Moving portrait of the model created for FITBOY"></video>
+          <span class="badge">Men's skincare</span>
+        </div>
+        <figcaption><b>FITBOY®</b><span>Created for a client proposal · Dutch personal-care brand</span></figcaption>
+      </figure>
+
+      <!-- MELUNE SLOT: replace this whole <figure> with a video card once assets/melune-motion.mp4 is ready -->
+      <figure class="reel soon">
+        <div class="frame"><div><em>Melune<br>serum reel</em><div class="mono" style="margin-top:14px">Coming soon</div></div></div>
+        <figcaption><b>melune</b><span>Peach Milk Glazing Serum</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="static">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Static <em>product visuals</em></h2>
+      <span class="mono">4:5 feed · 1:1 · 9:16 on request</span>
+    </div>
+
+    <div class="stills">
+      <figure><div class="ph"><img src="assets/dandrx-tile.webp" width="900" height="1125" loading="lazy" alt="DandRX shampoo bottle with lather on white tile"></div><figcaption>DandRX · Product hero</figcaption></figure>
+      <figure><div class="ph"><img src="assets/fitboy-linen.webp" width="900" height="1125" loading="lazy" alt="FITBOY bottle lying on white bed linen in soft light"></div><figcaption>FITBOY® · Texture &amp; mood</figcaption></figure>
+      <figure><div class="ph"><img src="assets/dandrx-lather.webp" width="900" height="1125" loading="lazy" alt="Man working lather into his scalp with the DandRX bottle in hand"></div><figcaption>DandRX · In use</figcaption></figure>
+      <figure><div class="ph"><img src="assets/fitboy-spotlight.webp" width="830" height="1038" loading="lazy" alt="FITBOY bottle under a single spotlight on a blue set"></div><figcaption>FITBOY® · Studio set</figcaption></figure>
+      <figure><div class="ph"><img src="assets/dandrx-shower.webp" width="900" height="1125" loading="lazy" alt="Man in the shower holding the DandRX bottle at his neck"></div><figcaption>DandRX · Lifestyle</figcaption></figure>
+      <figure><div class="ph"><img src="assets/fitboy-macro.webp" width="604" height="755" loading="lazy" alt="Close crop of the amber FITBOY bottle on white linen"></div><figcaption>FITBOY® · Detail</figcaption></figure>
+    </div>
+    <p class="note">All visuals above were created for client proposals, starting from each brand's real product images.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How we'd <em>work together</em></h2>
+      <span class="mono">Simple, ongoing</span>
+    </div>
+
+    <div class="how">
+      <div class="card">
+        <span class="mono">01</span>
+        <h3>You send product images</h3>
+        <p>Your packaging photos, plus any references or key messages you want to push this month.</p>
+      </div>
+      <div class="card">
+        <span class="mono">02</span>
+        <h3>I build realistic scenes</h3>
+        <p>Models, textures and settings generated around your real product, keeping the label and shape accurate.</p>
+      </div>
+      <div class="card">
+        <span class="mono">03</span>
+        <h3>Platform-ready delivery</h3>
+        <p>Reels in 9:16 and static posts in 4:5 or 1:1, ready to upload to Meta and TikTok.</p>
+      </div>
+    </div>
+
+    <div class="terms">
+      <div><span class="mono">Focus</span><b>Visual production</b></div>
+      <div><span class="mono">Captions / copy</span><b>Provided by you, or quoted separately</b></div>
+      <div><span class="mono">First drafts</span><b>About 2–3 days per batch</b></div>
+      <div><span class="mono">Communication</span><b>Upwork messages, fast replies</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <div class="sign">Jenny, <em>AI Visual &amp; Creative Designer</em></div>
+    <p>ADDBLANK · Based in South Korea · <a href="https://www.upwork.com/freelancers/~016999be613fe19f01">Upwork profile</a></p>
+  </footer>
+</div>
+
+</body>
+</html>
