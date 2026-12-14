@@ -94,15 +94,15 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
 .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
 .head h2{font-size:clamp(32px,4.4vw,52px);font-weight:500;letter-spacing:-.03em;line-height:1.05}
 .head p{color:var(--muted);max-width:34ch;font-size:15px}
-.grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:18px}
+.grid{display:grid;grid-template-columns:1.875fr 1fr 1fr;gap:18px}
 .grid figure{position:relative;border-radius:16px;overflow:hidden;background:#eee6df}
 .grid figure:first-child{grid-row:span 2}
-.grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;transition:transform .6s ease}
-.grid figure:first-child img{aspect-ratio:auto}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.grid figure:first-child img{aspect-ratio:3/4;height:auto}
 .grid figure:hover img{transform:scale(1.03)}
 .grid figcaption{position:absolute;left:12px;bottom:12px;font-size:12px;font-weight:500;padding:5px 10px;border-radius:99px;background:rgba(251,248,245,.9)}
 .fine{margin-top:22px;font-size:14px;color:var(--muted)}
-@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}.grid figure:first-child{grid-column:span 2;grid-row:auto}.grid figure:first-child img{aspect-ratio:4/5}.head{flex-direction:column;align-items:start}}
+@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}.grid figure:first-child{grid-column:span 2;grid-row:auto}.grid figure:not(:first-child) img{aspect-ratio:4/5}.head{flex-direction:column;align-items:start}}
 </style>
 <section class="sec">
   <div class="wrap">
@@ -111,7 +111,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
       <p>Feed-ready in 4:5 or 1:1, with 9:16 versions on request.</p>
     </div>
     <div class="grid">
-      <figure><img src="assets/melune-model.webp" width="1197" height="1600" style="object-position:22% 50%" loading="lazy" alt="Model holding the melune peach milk serum jar against her glowing cheek"><figcaption>melune · Hero with model</figcaption></figure>
+      <figure><img src="assets/melune-model.webp" width="1197" height="1600" loading="lazy" alt="Model holding the melune peach milk serum jar against her glowing cheek"><figcaption>melune · Hero with model</figcaption></figure>
       <figure><img src="assets/fitboy-spotlight.webp" width="830" height="1038" loading="lazy" alt="FITBOY bottle under a spotlight on a blue set"><figcaption>FITBOY® · Studio</figcaption></figure>
       <figure><img src="assets/melune-martini.webp" width="1200" height="1500" loading="lazy" alt="melune serum jar beside a peach milk cocktail on brushed steel"><figcaption>melune · Concept still</figcaption></figure>
       <figure><img src="assets/dandrx-tile.webp" width="900" height="1125" loading="lazy" alt="DandRX shampoo bottle with lather on white tile"><figcaption>DandRX · Product hero</figcaption></figure>
@@ -149,7 +149,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
     </div>
     <div class="terms">
       <div><span>Focus</span><b>Visual production</b></div>
-      <div><span>Captions &amp; copy</span><b>Provided by you, or quoted separately</b></div>
+      <div><span>Captions &amp; copy</span><b>Shared by you; copy support can be discussed if needed</b></div>
       <div><span>First drafts</span><b>About 2–3 days per batch</b></div>
       <div><span>Communication</span><b>Upwork messages, fast replies</b></div>
     </div>
